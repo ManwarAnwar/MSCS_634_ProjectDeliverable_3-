@@ -1,0 +1,2 @@
+Best params: {'n_neighbors': 9}
+Best CV score: 0.10331574718671217
